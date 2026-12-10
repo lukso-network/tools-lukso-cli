@@ -183,6 +183,6 @@ func (b *BesuClient) Version() (version string) {
 
 	// Besu version output to parse:
 
-	// besu/v24.7.0/linux-x86_64/oracle_openjdk-java-22
+	// besu/v26.11.3/linux-x86_64/oracle_openjdk-java-27
 	return strings.Split(cmdVer, "/")[1]
 }
