@@ -25,7 +25,7 @@ const (
 	tekuFolder = common.ClientDepsFolder + "/teku" // folder in which teku is stored (in tekuDepsFolder)
 
 	tekuInstallURL = "https://artifacts.consensys.net/public/teku/raw/names/teku.tar.gz/versions/|TAG|/teku-|TAG|.tar.gz"
-	jdkInstallURL  = "https://download.java.net/java/GA/jdk22.0.1/c7ec1332f7bb44aeba2eb341ae18aca4/8/GPL/openjdk-22.0.1_|OS|-|ARCH|_bin.tar.gz"
+	jdkInstallURL  = "https://download.java.net/java/GA/jdk27.0.1.1/c3a705caf5044be8aa0b09e62be69b20/4/GPL/openjdk-27.0.1.1_|OS|-|ARCH|_bin.tar.gz"
 )
 
 type TekuClient struct {

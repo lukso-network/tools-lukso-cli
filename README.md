@@ -23,7 +23,7 @@ The LUKSO CLI is able to install multiple clients for running the node.
 | Geth           | v1.17.2 | https://github.com/ethereum/go-ethereum/releases/tag/v1.17.2   |
 | Erigon         | v3.3.8  | https://github.com/erigontech/erigon/releases/tag/v3.3.8       |
 | Nethermind     | v1.36.0  | https://github.com/NethermindEth/nethermind/releases/tag/1.36.0 |
-| Besu           | v26.1.0  | https://github.com/hyperledger/besu/releases/tag/26.1.0         |
+| Besu           | v26.11.3  | https://github.com/hyperledger/besu/releases/tag/26.11.3         |
 | Prysm          | v7.1.2   | https://github.com/prysmaticlabs/prysm/releases/tag/v7.1.2      |
 | Lighthouse     | v8.1.1   | https://github.com/sigp/lighthouse/releases/tag/v8.1.1          |
 | Teku           | v26.2.0  | https://github.com/Consensys/teku/releases/tag/26.2.0           |
@@ -209,7 +209,7 @@ $ lukso install --geth-tag 1.14.7 --geth-commit-hash aa55f5ea
 | --erigon-tag value             | Tag for Erigon                                      | "3.3.8"    |
 | --lighthouse-tag value         | Tag for Lighthouse                                  | "v8.1.1"   |
 | --teku-tag value               | Tag for Teku                                        | "26.2.0"   |
-| --besu-tag value               | Tag for Besu                                        | "26.1.0"   |
+| --besu-tag value               | Tag for Besu                                        | "26.11.3"   |
 | --nimbus2-tag value            | Tag for Nimbus2                                     | "26.3.0"   |
 | --nimbus2-commit-hash value    | A hash of commit that is bound to given release tag | "6aa946f8" |
 | --nethermind-tag value         | Tag for Teku                                        | "1.36.0"   |
